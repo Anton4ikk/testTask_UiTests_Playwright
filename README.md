@@ -7,3 +7,7 @@
 
 1. В режиме CI/CD `npx playwright test`
 2. Локально с просмотром окна браузера `npx playwright test --headed`
+
+## License
+
+Licensed under the [GNU Affero General Public License v3.0](LICENSE), copyright (c) 2026 Anton Bazhenov.
